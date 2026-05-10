@@ -1,0 +1,269 @@
+
+<!-- 🌸 FRASES BONITAS -->
+
+<div class="contenedor-frases">
+
+    <h2 id="frases"></h2>
+
+</div>
+
+<!-- 🎁 BOTONES -->
+
+<div class="contenedor-botones">
+
+    <button class="btn-sorpresa" onclick="sorpresa()">
+        🎁 Abrir sorpresa
+    </button>
+
+    <a href="fotos.2.html" class="btn-fotos">
+        📸 Ver galería
+    </a>
+
+    <a href="foto.html" class="btn-fotos">
+        📸 Ver recuerdos
+    </a>
+
+</div>
+
+<!-- ➜ SIGUIENTE -->
+
+<div style="text-align:center; margin-top:40px;">
+
+    <a href="foto.html" class="btn-siguiente">
+        ➜ Siguiente sorpresa
+    </a>
+
+</div>
+
+<!-- 💖 POPUP -->
+
+<div class="popup" id="popup">
+
+    <div class="popup-contenido">
+
+        <span class="cerrar" onclick="cerrarPopup()">
+            ✖
+        </span>
+
+        <h2>Para ti mamá ❤️</h2>
+
+        <p>
+            Gracias por estar siempre conmigo,
+            por cuidarme y darme tanto amor 🌸
+            <br><br>
+            Eres la mejor mamá del mundo 💕
+        </p>
+
+    </div>
+
+</div>
+
+<style>
+
+/* 🌸 CONTENEDOR */
+
+.contenedor-frases{
+    width:90%;
+    margin:50px auto;
+    text-align:center;
+}
+
+/* ✨ FRASES */
+
+#frases{
+    font-size:45px;
+    color:#d63384;
+    animation:aparecer 1s ease;
+    min-height:70px;
+    font-weight:bold;
+}
+
+/* 🎁 BOTONES */
+
+.contenedor-botones{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+    margin-top:40px;
+}
+
+/* 🌸 BOTONES */
+
+.btn-sorpresa,
+.btn-fotos,
+.btn-siguiente{
+
+    background:linear-gradient(135deg,#ff5c8a,#ff2f6d);
+    color:white;
+    padding:15px 35px;
+    border-radius:35px;
+    text-decoration:none;
+    border:none;
+    font-size:20px;
+    cursor:pointer;
+    transition:0.3s;
+    box-shadow:0 8px 20px rgba(0,0,0,0.2);
+    display:inline-block;
+}
+
+/* ✨ HOVER */
+
+.btn-sorpresa:hover,
+.btn-fotos:hover,
+.btn-siguiente:hover{
+
+    transform:scale(1.08);
+    background:linear-gradient(135deg,#ff2f6d,#ff5c8a);
+}
+
+/* 🌸 POPUP */
+
+.popup{
+    display:none;
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,0.5);
+    justify-content:center;
+    align-items:center;
+    z-index:999;
+}
+
+/* 💖 CONTENIDO */
+
+.popup-contenido{
+    background:white;
+    width:90%;
+    max-width:500px;
+    padding:40px;
+    border-radius:30px;
+    text-align:center;
+    animation:popupAnimado 0.5s ease;
+    position:relative;
+}
+
+.popup-contenido h2{
+    color:#d63384;
+    margin-bottom:20px;
+}
+
+.popup-contenido p{
+    font-size:20px;
+    line-height:1.6;
+}
+
+/* ❌ CERRAR */
+
+.cerrar{
+    position:absolute;
+    top:15px;
+    right:20px;
+    font-size:25px;
+    cursor:pointer;
+    color:#ff2f6d;
+}
+
+/* ✨ ANIMACIONES */
+
+@keyframes popupAnimado{
+
+    from{
+        transform:scale(0.5);
+        opacity:0;
+    }
+
+    to{
+        transform:scale(1);
+        opacity:1;
+    }
+}
+
+@keyframes aparecer{
+
+    from{
+        opacity:0;
+        transform:translateY(20px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+/* 📱 RESPONSIVE */
+
+@media(max-width:768px){
+
+    #frases{
+        font-size:30px;
+    }
+
+    .btn-sorpresa,
+    .btn-fotos,
+    .btn-siguiente{
+        width:90%;
+        text-align:center;
+    }
+}
+
+</style>
+
+<script>
+
+/* 🌸 FRASES */
+
+const frases = [
+
+"Te amo mamá ❤️",
+"Gracias por cuidarme 🌸",
+"Eres mi inspiración ✨",
+"La mejor mamá del mundo 💕",
+"Mi lugar seguro 💖",
+"Siempre contigo 🌷"
+
+];
+
+let contador = 0;
+
+function cambiarFrase(){
+
+document.getElementById("frases").innerHTML =
+frases[contador];
+
+contador++;
+
+if(contador >= frases.length){
+
+contador = 0;
+
+}
+
+}
+
+cambiarFrase();
+
+setInterval(cambiarFrase,2500);
+
+/* 🎁 ABRIR POPUP */
+
+function sorpresa(){
+
+document.getElementById("popup").style.display =
+"flex";
+
+}
+
+/* ❌ CERRAR */
+
+function cerrarPopup(){
+
+document.getElementById("popup").style.display =
+"none";
+
+}
+
+</script>

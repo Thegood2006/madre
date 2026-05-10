@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Para Mi Mamá ❤️</title>
+
+<!-- FUENTE -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<!-- AUDIO -->
+<audio autoplay loop controls>
+   <source src="audio/HUMBE - fantasmas (3).mp3" type="audio/mp3">
+</audio>
+
+<style>
+
+/* 🌸 GENERAL */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#ffd6e7,#fff0f5,#ffe4ec);
+    overflow-x:hidden;
+    color:#5a2a3a;
+    scroll-behavior:smooth;
+}
+
+/* ✨ TEXTO ESCRIBIENDO */
+
+#texto-escribiendo{
+    text-align:center;
+    font-size:35px;
+    margin-top:20px;
+    color:#d63384;
+    font-weight:bold;
+    animation:brillo 2s infinite alternate;
+}
+
+/* 🌸 HEADER */
+
+header{
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:30px;
+}
+
+/* TITULO */
+
+h1{
+    font-size:65px;
+    margin-bottom:20px;
+    animation:aparecer 2s ease;
+    text-shadow:0 0 15px rgba(255,105,180,0.5);
+}
+
+/* TEXTO */
+
+p{
+    font-size:22px;
+    max-width:700px;
+    line-height:1.7;
+}
+
+/* FOTO PRINCIPAL */
+
+.foto-principal{
+    width:250px;
+    height:250px;
+    object-fit:cover;
+    border-radius:50%;
+    margin-bottom:25px;
+    border:6px solid white;
+    box-shadow:0 10px 25px rgba(0,0,0,0.2);
+    transition:0.5s;
+}
+
+.foto-principal:hover{
+    transform:scale(1.06) rotate(2deg);
+}
+
+/* 🌸 BOTONES */
+
+.btn,
+a{
+
+    margin-top:20px;
+    padding:15px 35px;
+    border:none;
+    border-radius:40px;
+    background:linear-gradient(135deg,#ff5c8a,#ff2f6d);
+    color:white;
+    font-size:20px;
+    cursor:pointer;
+    transition:0.3s;
+    box-shadow:0 8px 20px rgba(0,0,0,0.2);
+    text-decoration:none;
+    display:inline-block;
+    font-weight:bold;
+}
+
+.btn:hover,
+a:hover{
+    transform:translateY(-5px) scale(1.05);
+}
+
+/* 💖 MENSAJE */
+
+.mensaje{
+    display:none;
+    margin-top:40px;
+    background:white;
+    padding:35px;
+    border-radius:30px;
+    max-width:700px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.15);
+    animation:aparecer 1s ease;
+}
+
+/* 🌸 CORAZONES */
+
+.corazon{
+    position:fixed;
+    color:#ff4d88;
+    font-size:25px;
+    animation:caer linear forwards;
+    top:-10px;
+    pointer-events:none;
+}
+
+/* 🌸 TITULO BANNER */
+
+.titulo-banner{
+    text-align:center;
+    font-size:50px;
+    margin-top:40px;
+    color:#d63384;
+}
+
+/* ✨ BANNER */
+
+.banner{
+    width:90%;
+    max-width:1000px;
+    height:500px;
+    margin:40px auto;
+    overflow:hidden;
+    border-radius:30px;
+    box-shadow:0 15px 35px rgba(0,0,0,0.2);
+    position:relative;
+}
+
+.banner::after{
+    content:"💖";
+    position:absolute;
+    bottom:15px;
+    right:20px;
+    font-size:35px;
+    animation:latido 1.5s infinite;
+}
+
+/* SLIDES */
+
+.slides{
+    display:flex;
+    width:400%;
+    height:100%;
+    animation:mover 16s infinite;
+}
+
+.slides img{
+    width:150%;
+    height:150%;
+    object-fit:cover;
+    transition:0.5s;
+}
+
+.slides img:hover{
+    transform:scale(1.02);
+}
+
+/* 💌 CARTA */
+
+.carta{
+    background:white;
+    padding:35px;
+    width:85%;
+    max-width:700px;
+    margin:40px auto;
+    border-radius:30px;
+    text-align:center;
+    display:none;
+    box-shadow:0 10px 30px rgba(0,0,0,0.15);
+    animation:subir 1s ease;
+}
+
+/* 🌸 FOOTER */
+
+footer{
+    text-align:center;
+    padding:40px;
+    font-size:20px;
+    color:#d63384;
+    font-weight:bold;
+}
+
+/* ✨ ANIMACIONES */
+
+@keyframes caer{
+    to{
+        transform:translateY(110vh);
+    }
+}
+
+@keyframes aparecer{
+    from{
+        opacity:0;
+        transform:translateY(30px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+@keyframes mover{
+
+    0%{transform:translateX(0%);}
+    20%{transform:translateX(0%);}
+
+    25%{transform:translateX(-25%);}
+    45%{transform:translateX(-25%);}
+
+    50%{transform:translateX(-50%);}
+    70%{transform:translateX(-50%);}
+
+    75%{transform:translateX(-75%);}
+    95%{transform:translateX(-75%);}
+
+    100%{transform:translateX(0%);}
+}
+
+@keyframes brillo{
+
+    from{
+        opacity:0.7;
+    }
+
+    to{
+        opacity:1;
+        text-shadow:0 0 15px #ff5c8a;
+    }
+}
+
+@keyframes subir{
+
+    from{
+        opacity:0;
+        transform:translateY(50px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+@keyframes latido{
+
+    0%{
+        transform:scale(1);
+    }
+
+    50%{
+        transform:scale(1.3);
+    }
+
+    100%{
+        transform:scale(1);
+    }
+}
+
+/* 📱 RESPONSIVE */
+
+@media(max-width:768px){
+
+    h1{
+        font-size:42px;
+    }
+
+    p{
+        font-size:18px;
+    }
+
+    #texto-escribiendo{
+        font-size:25px;
+    }
+
+    .banner{
+        height:300px;
+    }
+
+    .titulo-banner{
+        font-size:35px;
+    }
+
+    .foto-principal{
+        width:180px;
+        height:180px;
+    }
+
+    .btn,a{
+        font-size:16px;
+        padding:12px 22px;
+    }
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- ✨ TEXTO -->
+
+<h2 id="texto-escribiendo"></h2>
+
+<!-- 🌸 HEADER -->
+
+<header>
+
+<h1>Te Amo Mamá ❤️</h1>
+
+<img class="foto-principal"
+src="fotos/madre3.jpeg"
+alt="Mamá">
+
+<p>
+Gracias por estar siempre conmigo,
+por cuidarme y apoyarme cada día.
+Eres la persona más importante de mi vida 💖
+</p>
+
+<button class="btn" onclick="mostrarMensaje()">
+Presiona aquí ✨
+</button>
+
+<div class="mensaje" id="mensaje">
+
+<h2>Para ti mamá 💕</h2>
+
+<br>
+
+<p>
+Gracias por tu amor infinito,
+por cada abrazo y cada consejo.
+Siempre serás mi lugar seguro 🌸
+</p>
+
+</div>
+
+</header>
+
+<!-- 🌸 BANNER -->
+
+<h2 class="titulo-banner">
+Nuestros recuerdos 💕
+</h2>
+
+<div class="banner">
+
+<div class="slides">
+
+<img src="fotos/madre1.jpg.jpeg">
+<img src="fotos/madre3.jpeg">
+<img src="fotos/madre.2.jpeg">
+<img src="fotos/madre.2.jpeg">
+
+</div>
+
+</div>
+
+<!-- 💌 CARTA -->
+
+<div style="text-align:center;">
+
+<button class="btn" onclick="abrirCarta()">
+Abrir Carta 💌
+</button>
+
+<br>
+
+<a href="banner.html">
+🌸 Ver banner
+</a>
+
+<a href="fotos.2.html">
+📸 Ver galería
+</a>
+
+</div>
+
+<div class="carta" id="carta">
+
+<h2>Mi querida mamá ❤️</h2>
+
+<br>
+
+<p>
+No existen palabras suficientes para agradecer
+todo lo que haces por mí.
+Gracias por cuidarme, escucharme y darme tanto amor.
+<br><br>
+Eres la mejor mamá del mundo 🌸
+</p>
+
+</div>
+<a href="banner.html" class="btn-siguiente">
+        ➜ Siguiente sorpresa
+    </a>
+
+<!-- 🌸 FOOTER -->
+
+<footer>
+Hecho con mucho amor 💖
+</footer>
+
+<!-- ✨ JAVASCRIPT -->
+
+<script>
+
+/* 🌸 TEXTO ESCRIBIENDO */
+
+const texto = "Gracias por todo mamá ❤️";
+
+let i = 0;
+
+function escribir(){
+
+   if(i < texto.length){
+
+      document.getElementById("texto-escribiendo").innerHTML += texto.charAt(i);
+
+      i++;
+
+      setTimeout(escribir,120);
+   }
+}
+
+escribir();
+
+/* 💖 MENSAJE */
+
+function mostrarMensaje(){
+
+    document.getElementById("mensaje").style.display="block";
+}
+
+/* 💌 CARTA */
+
+function abrirCarta(){
+
+    document.getElementById("carta").style.display="block";
+}
+
+/* 🌸 CORAZONES */
+
+function crearCorazon(){
+
+    const corazon = document.createElement("div");
+
+    corazon.classList.add("corazon");
+
+    const emojis = ["💖","🌸","💕","❤️","✨"];
+
+    corazon.innerHTML =
+    emojis[Math.floor(Math.random()*emojis.length)];
+
+    corazon.style.left =
+    Math.random() * window.innerWidth + "px";
+
+    corazon.style.animationDuration =
+    (Math.random()*3 + 2) + "s";
+
+    document.body.appendChild(corazon);
+
+    setTimeout(()=>{
+
+        corazon.remove();
+
+    },5000);
+}
+
+setInterval(crearCorazon,300);
+
+/* 🌸 FLORES */
+
+function crearFlor(){
+
+const flor = document.createElement("div");
+
+flor.innerHTML = "🌸";
+
+flor.style.position = "fixed";
+
+flor.style.left =
+Math.random() * window.innerWidth + "px";
+
+flor.style.top = "-20px";
+
+flor.style.fontSize =
+(Math.random()*20 + 15) + "px";
+
+flor.style.animation =
+"caer " + (Math.random()*4 + 4) + "s linear";
+
+document.body.appendChild(flor);
+
+setTimeout(()=>{
+
+flor.remove();
+
+},7000);
+
+}
+
+setInterval(crearFlor,800);
+
+</script>
+
+</body>
+</html>

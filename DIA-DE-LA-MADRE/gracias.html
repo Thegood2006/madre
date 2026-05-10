@@ -1,0 +1,230 @@
+<!-- 🌸 ARCHIVO: gracias.html -->
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Gracias Mamá ❤️</title>
+
+<style>
+
+body{
+    margin:0;
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#ffd6e7,#fff0f5,#ffe4ec);
+    font-family:'Segoe UI',sans-serif;
+    overflow-x:hidden;
+    padding:30px;
+}
+
+/* 🌸 CONTENEDOR */
+
+.gracias{
+    background:white;
+    padding:50px;
+    border-radius:30px;
+    text-align:center;
+    box-shadow:0 15px 35px rgba(0,0,0,0.2);
+    animation:aparecer 1.5s ease;
+    max-width:800px;
+}
+
+/* 🌸 TITULOS */
+
+h1{
+    color:#d63384;
+    font-size:60px;
+    margin-bottom:20px;
+}
+
+p{
+    font-size:24px;
+    color:#555;
+    line-height:1.7;
+}
+
+h2{
+    margin-top:30px;
+    color:#ff2f6d;
+    font-size:30px;
+}
+
+/* 🌸 FOTO */
+
+.foto-mama{
+    width:300px;
+    border-radius:20px;
+    margin-top:30px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.2);
+    transition:0.4s;
+}
+
+.foto-mama:hover{
+    transform:scale(1.05);
+}
+
+/* 🌹 ROSAS */
+
+.rosas{
+
+    margin-top:35px;
+    font-size:55px;
+    text-align:center;
+    animation:flotar 3s infinite alternate;
+}
+
+/* 💖 FRASE */
+
+.frase-rosas{
+
+    margin-top:25px;
+    background:#fff0f5;
+    padding:25px;
+    border-radius:25px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.1);
+    animation:aparecer 2s ease;
+}
+
+.frase-rosas p{
+
+    font-size:24px;
+    color:#d63384;
+    line-height:1.7;
+    font-weight:bold;
+}
+
+/* 🌸 BOTON */
+
+.btn-siguiente{
+
+    margin-top:40px;
+    background:linear-gradient(135deg,#ff5c8a,#ff2f6d);
+    color:white;
+    padding:18px 40px;
+    border-radius:40px;
+    text-decoration:none;
+    font-size:22px;
+    font-weight:bold;
+    transition:0.4s;
+    box-shadow:0 10px 25px rgba(0,0,0,0.2);
+    display:inline-block;
+}
+
+.btn-siguiente:hover{
+
+    transform:scale(1.08);
+    background:linear-gradient(135deg,#ff2f6d,#ff5c8a);
+}
+
+/* ✨ ANIMACIONES */
+
+@keyframes aparecer{
+
+    from{
+        opacity:0;
+        transform:scale(0.7);
+    }
+
+    to{
+        opacity:1;
+        transform:scale(1);
+    }
+}
+
+@keyframes flotar{
+
+    from{
+        transform:translateY(0px);
+    }
+
+    to{
+        transform:translateY(-12px);
+    }
+}
+
+/* 📱 RESPONSIVE */
+
+@media(max-width:768px){
+
+    h1{
+        font-size:40px;
+    }
+
+    p,
+    .frase-rosas p{
+        font-size:20px;
+    }
+
+    h2{
+        font-size:24px;
+    }
+
+    .foto-mama{
+        width:90%;
+    }
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="gracias">
+
+    <h1>Gracias Mamá ❤️</h1>
+
+    <p>
+        Gracias por cada abrazo,
+        cada consejo y cada momento hermoso.
+    </p>
+
+    <h2>
+        Con mucho amor de tu hijo Jonathan 💖🌸
+    </h2>
+
+    <!-- 🌸 FOTO -->
+
+    <img 
+    src="fotos/madre1.jpg.jpeg" 
+    alt="Mamá" 
+    class="foto-mama">
+
+    <!-- 🌹 ROSAS -->
+
+    <div class="rosas">
+
+        🌹 🌹 🌹 🌹 🌹
+
+    </div>
+
+    <!-- 💖 FRASE -->
+
+    <div class="frase-rosas">
+
+        <p>
+            No te doy rosas reales porque se marchitan...
+            <br><br>
+            Pero te doy estas rosas virtuales 🌹
+            que duran para toda la vida ❤️
+        </p>
+
+    </div>
+
+    <!-- 🌸 BOTON -->
+
+    <a href="MADRE.HTML" class="btn-siguiente">
+        ⬅ Regresar al inicio
+    </a>
+
+</div>
+
+</body>
+
+</html>e>

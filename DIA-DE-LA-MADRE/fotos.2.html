@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Galería para Mamá 💖</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+/* 🌸 GENERAL */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#ffd6e7,#fff0f5,#ffe4ec);
+    overflow-x:hidden;
+    color:#5a2a3a;
+}
+
+/* 🌸 TITULO */
+
+.titulo{
+
+    text-align:center;
+    margin-top:40px;
+    font-size:55px;
+    color:#d63384;
+    animation:aparecer 1s ease;
+}
+
+/* 🌸 SUBIR */
+
+.subir-mamas{
+    width:90%;
+    max-width:700px;
+    margin:50px auto;
+    background:white;
+    padding:45px;
+    border-radius:35px;
+    text-align:center;
+    box-shadow:0 10px 30px rgba(0,0,0,0.15);
+}
+
+/* TEXTO */
+
+.subir-mamas p{
+    font-size:20px;
+    color:#666;
+    margin-top:10px;
+    margin-bottom:30px;
+}
+
+/* INPUT */
+
+#subirMama{
+    display:none;
+}
+
+/* 🌸 BOTON */
+
+.boton-subir{
+
+    background:linear-gradient(135deg,#ff5c8a,#ff2f6d);
+    color:white;
+    padding:16px 35px;
+    border-radius:35px;
+    cursor:pointer;
+    font-size:20px;
+    transition:0.4s;
+    display:inline-block;
+    box-shadow:0 10px 25px rgba(0,0,0,0.2);
+    font-weight:bold;
+}
+
+.boton-subir:hover{
+
+    transform:scale(1.08);
+}
+
+/* 🌸 GALERIA */
+
+.galeria-mamas{
+    width:90%;
+    margin:60px auto;
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:30px;
+}
+
+/* 🌸 TARJETAS */
+
+.foto-card{
+    position:relative;
+    animation:aparecerFoto 0.8s ease;
+}
+
+/* 🌸 IMAGEN */
+
+.foto-card img{
+    width:270px;
+    height:270px;
+    object-fit:cover;
+    border-radius:25px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.2);
+    transition:0.4s;
+    border:5px solid white;
+}
+
+.foto-card img:hover{
+    transform:scale(1.05);
+}
+
+/* 🌸 BOTON BORRAR */
+
+.borrar-btn{
+    position:absolute;
+    top:10px;
+    right:10px;
+    border:none;
+    background:#ff2f6d;
+    color:white;
+    width:40px;
+    height:40px;
+    border-radius:50%;
+    cursor:pointer;
+    font-size:18px;
+    transition:0.3s;
+    font-weight:bold;
+}
+
+.borrar-btn:hover{
+    transform:scale(1.1);
+    background:#d90452;
+}
+
+/* 🌸 MENSAJE */
+
+.vacio{
+    text-align:center;
+    font-size:24px;
+    color:#999;
+    margin-top:40px;
+}
+
+/* 🌸 BOTON REGRESAR */
+
+.contenedor-btn{
+    text-align:center;
+    margin-bottom:60px;
+}
+
+.btn-anterior{
+
+    background:linear-gradient(135deg,#ff5c8a,#ff2f6d);
+    color:white;
+    padding:18px 40px;
+    border-radius:40px;
+    text-decoration:none;
+    font-size:22px;
+    font-weight:bold;
+    transition:0.4s;
+    box-shadow:0 10px 25px rgba(0,0,0,0.2);
+    display:inline-block;
+}
+
+.btn-anterior:hover{
+
+    transform:scale(1.08);
+}
+
+/* ✨ ANIMACIONES */
+
+@keyframes aparecer{
+
+    from{
+        opacity:0;
+        transform:translateY(30px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+@keyframes aparecerFoto{
+
+    from{
+        opacity:0;
+        transform:scale(0.5) rotate(-10deg);
+    }
+
+    to{
+        opacity:1;
+        transform:scale(1) rotate(0deg);
+    }
+}
+
+/* 🌸 FLORES */
+
+.flor{
+    position:fixed;
+    top:-20px;
+    animation:caer linear forwards;
+    pointer-events:none;
+}
+
+@keyframes caer{
+
+    to{
+        transform:translateY(110vh);
+    }
+}
+
+/* 📱 RESPONSIVE */
+
+@media(max-width:768px){
+
+    .titulo{
+        font-size:38px;
+    }
+
+    .subir-mamas{
+        padding:30px;
+    }
+
+    .foto-card img{
+        width:90vw;
+        height:320px;
+    }
+
+    .btn-anterior{
+        font-size:18px;
+        padding:15px 28px;
+    }
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- 🌸 TITULO -->
+
+<h1 class="titulo">
+Galería para Mamá 💖
+</h1>
+
+<!-- 🌸 SUBIR FOTO -->
+
+<section class="subir-mamas">
+
+    <p>
+        Sube una foto especial junto a tu mamá 🌸
+    </p>
+
+    <label for="subirMama" class="boton-subir">
+        📸 Subir Foto
+    </label>
+
+    <input 
+    type="file" 
+    id="subirMama"
+    accept="image/*">
+
+</section>
+
+<!-- 🌸 GALERIA -->
+
+<div class="galeria-mamas" id="galeriaMamas">
+
+</div>
+
+<!-- 🌸 BOTON -->
+
+<div class="contenedor-btn">
+
+    <a href="gracias.html" class="btn-anterior">
+        ➜ Sorpresa anterior
+    </a>
+
+</div>
+
+<!-- 🌸 JAVASCRIPT -->
+
+<script>
+
+/* 🌸 ELEMENTOS */
+
+const subirMama =
+document.getElementById("subirMama");
+
+const galeriaMamas =
+document.getElementById("galeriaMamas");
+
+/* 🌸 LOCAL STORAGE */
+
+let fotos =
+JSON.parse(localStorage.getItem("fotosMama")) || [];
+
+/* 🌸 MOSTRAR */
+
+mostrarFotos();
+
+/* 🌸 SUBIR FOTO */
+
+subirMama.addEventListener("change",function(){
+
+const archivo = this.files[0];
+
+if(!archivo) return;
+
+/* VALIDAR */
+
+if(!archivo.type.startsWith("image/")){
+
+alert("Solo puedes subir imágenes 🌸");
+
+return;
+
+}
+
+/* LEER FOTO */
+
+const lector = new FileReader();
+
+lector.onload = function(e){
+
+/* GUARDAR */
+
+fotos.push(e.target.result);
+
+localStorage.setItem(
+"fotosMama",
+JSON.stringify(fotos)
+);
+
+/* ACTUALIZAR */
+
+mostrarFotos();
+
+}
+
+lector.readAsDataURL(archivo);
+
+});
+
+/* 🌸 MOSTRAR FOTOS */
+
+function mostrarFotos(){
+
+galeriaMamas.innerHTML = "";
+
+/* VACIO */
+
+if(fotos.length === 0){
+
+galeriaMamas.innerHTML = `
+
+<p class="vacio">
+No hay fotos todavía 💖
+</p>
+
+`;
+
+return;
+
+}
+
+/* CREAR FOTOS */
+
+fotos.forEach((foto,index)=>{
+
+const card =
+document.createElement("div");
+
+card.classList.add("foto-card");
+
+/* IMAGEN */
+
+const img =
+document.createElement("img");
+
+img.src = foto;
+
+/* BOTON */
+
+const btn =
+document.createElement("button");
+
+btn.innerHTML = "✖";
+
+btn.classList.add("borrar-btn");
+
+/* BORRAR */
+
+btn.onclick = ()=>{
+
+fotos.splice(index,1);
+
+localStorage.setItem(
+"fotosMama",
+JSON.stringify(fotos)
+);
+
+mostrarFotos();
+
+}
+
+/* AGREGAR */
+
+card.appendChild(img);
+
+card.appendChild(btn);
+
+galeriaMamas.appendChild(card);
+
+});
+
+}
+
+/* 🌸 FLORES */
+
+function crearFlor(){
+
+const flor =
+document.createElement("div");
+
+flor.classList.add("flor");
+
+flor.innerHTML = "🌸";
+
+flor.style.left =
+Math.random()*window.innerWidth + "px";
+
+flor.style.fontSize =
+(Math.random()*20 + 15) + "px";
+
+flor.style.animationDuration =
+(Math.random()*4 + 4) + "s";
+
+document.body.appendChild(flor);
+
+setTimeout(()=>{
+
+flor.remove();
+
+},7000);
+
+}
+
+setInterval(crearFlor,800);
+
+</script>
+
+</body>
+
+</html>
